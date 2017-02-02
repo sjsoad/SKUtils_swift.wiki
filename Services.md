@@ -12,6 +12,7 @@ Contains several features that require user permission in order to use them in a
 - Locations
 - Microphone
 - Photos
+
 You can check state of permission and request them if needed.
 
 **P.S.: requires AlertActionBuilder and AlertBuilder**
